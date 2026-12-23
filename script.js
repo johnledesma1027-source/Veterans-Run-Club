@@ -18,3 +18,24 @@
     document.getElementById('next').hidden = true;
   }
 }
+
+// Reels with a data-video file play silently while they are on screen and pause when they aren't.
+// Tapping one still opens it on Instagram, with sound.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const onScreen = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (isIntersecting) target.play().catch(() => {}); else target.pause();
+    }
+  }, { threshold: 0.5 });
+
+  for (const reel of document.querySelectorAll('.reel[data-video]')) {
+    const image = reel.querySelector('img');
+    const video = document.createElement('video');
+    Object.assign(video, { muted: true, loop: true, playsInline: true, preload: 'none', src: reel.dataset.video });
+    video.setAttribute('aria-hidden', 'true');
+    // The photo stays underneath until the video is really playing.
+    video.addEventListener('playing', () => reel.classList.add('playing'));
+    image.after(video);
+    onScreen.observe(video);
+  }
+}

@@ -76,6 +76,9 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .reel>span:last-child{text-decoration:underline}
 .reel-cover{position:relative}
 .reel-cover img{width:100%}
+.reel-cover video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.playing video{opacity:1}
+.playing .reel-cover svg{display:none}
 .reel-cover svg{position:absolute;left:0;bottom:0;width:72px;height:72px}
 .reel:hover svg{width:88px;height:88px}
 
