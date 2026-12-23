@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Veterans Run Club//2027 Runs//EN
+X-WR-CALNAME:Veterans Run Club 2027
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:vrc-20270109@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270109T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club: Bywater
+LOCATION:Bywater\, New Orleans\, LA
+DESCRIPTION:Meet across the iron bridge on Piety Wharf\, across the stree
+ t from Applied Arts Coffee. Plenty of free parking. 3-4 miles. Run\, jog
+  or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270213@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270213T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club: City Park
+LOCATION:City Park\, New Orleans\, LA
+DESCRIPTION:Meet at the Peristyle (Pantheon Building). 3-4 miles. Run\, j
+ og or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270313@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270313T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club: Audubon Park
+LOCATION:Audubon Park\, New Orleans\, LA
+DESCRIPTION:Meet at the WWI Louisiana Roll of Honor. Parking is available
+  around Pavilion 10. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270410@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270410T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270508@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270508T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270612@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270612T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270710@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270710T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270814@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270814T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20270911@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20270911T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20271009@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20271009T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20271111@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Veterans Run Club: Veterans Day Run
+DESCRIPTION:Time and place to be announced.
+END:VEVENT
+BEGIN:VEVENT
+UID:vrc-20271211@veteransrunclub
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/Chicago:20271211T090000
+DURATION:PT1H30M
+SUMMARY:Veterans Run Club
+DESCRIPTION:Location to be announced. 3-4 miles. Run\, jog or walk.
+END:VEVENT
+END:VCALENDAR
