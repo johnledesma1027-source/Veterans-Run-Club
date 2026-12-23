@@ -60,11 +60,24 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .next-info p{max-width:44em}
 
 /* Why */
-.why{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px clamp(32px,6vw,88px);padding-block:clamp(64px,9vw,120px)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px clamp(32px,5vw,64px);padding-block:clamp(64px,9vw,120px)}
 .why-lead p{margin-top:24px;font-size:1.25rem;line-height:1.5;max-width:32em}
 .why-photo{grid-column:2;grid-row:1/3;width:100%;align-self:center}
 .values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px;align-self:end}
 .values dt{font-weight:700;font-size:1.125rem;margin-bottom:4px}
+
+/* Reels */
+.reels{display:grid;grid-template-columns:minmax(0,1.25fr) repeat(2,minmax(0,1fr));gap:40px 24px;align-items:center;padding-bottom:clamp(64px,9vw,120px)}
+.reels p{margin:20px 0 16px;max-width:26em;font-size:1.1875rem}
+.reels .text-link{display:inline-block}
+.reel{text-decoration:none}
+.reel strong,.reel>span{display:block}
+.reel strong{margin-top:14px;font-size:1.125rem}
+.reel>span:last-child{text-decoration:underline}
+.reel-cover{position:relative}
+.reel-cover img{width:100%}
+.reel-cover svg{position:absolute;left:0;bottom:0;width:72px;height:72px}
+.reel:hover svg{width:88px;height:88px}
 
 /* Runs */
 .runs{background:var(--gold);padding-block:clamp(56px,8vw,104px)}
@@ -118,11 +131,13 @@ footer{display:flex;align-items:center;gap:28px;padding:40px var(--edge);backgro
   .hero-text{width:auto}
   .skyline{height:90vw}
   .hero-text{padding:32px var(--gutter) 44px}
-  .why-photo{grid-column:auto;grid-row:auto}
+  .why-photo{grid-column:auto;grid-row:auto;width:calc(100% + 2*var(--gutter));max-width:none;margin-inline:calc(-1*var(--gutter))}
   .placed{grid-template-columns:minmax(0,1fr)}
   .placed li+li{border-left:0;border-top:2px solid var(--gold)}
   .placed a{margin-top:0}
   .first-text{order:-1}
+  .reels{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px;align-items:start}
+  .reels>div{grid-column:1/-1}
 }
 @media(max-width:640px){
   .top nav a:not(.join-link){display:none}
