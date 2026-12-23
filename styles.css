@@ -2,7 +2,7 @@
 @font-face{font-family:"Public Sans";src:url(fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
 :root{
-  color-scheme:light;
+  color-scheme:dark;
   --gold:#e3ae35;      /* shirt print */
   --black:#000;        /* shirt */
   --olive:#44462c;     /* logo ring */
@@ -14,7 +14,7 @@
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--white);color:var(--black);font:1.0625rem/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--black);color:var(--white);font:1.0625rem/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}
 ol,ul{list-style:none}
@@ -26,7 +26,7 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
 a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .wrap{max-width:1280px;margin-inline:auto;padding-inline:var(--gutter)}
 .skip{position:absolute;left:-999px}
-.skip:focus{left:12px;top:12px;z-index:9;background:var(--white);padding:12px 16px}
+.skip:focus{left:12px;top:12px;z-index:9;background:var(--white);color:var(--black);padding:12px 16px}
 
 .button{display:inline-flex;align-items:center;min-height:52px;padding:10px 26px;background:var(--black);color:var(--gold);font-weight:700;text-decoration:none}
 .button:hover{background:var(--white);color:var(--black)}
@@ -58,10 +58,12 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .wing i{display:block;height:8px;background:currentColor;clip-path:polygon(0 0,100% 0,100% 100%,8px 100%)}
 .wing i:nth-child(1){width:72px}.wing i:nth-child(2){width:54px}.wing i:nth-child(3){width:36px}
 .wing.right{transform:scaleX(-1)}
+.next{border-bottom:2px solid var(--gold)}
 .next h2{font-size:clamp(1.75rem,3vw,2.5rem);margin-bottom:8px}
 .next-info p{max-width:44em}
 
 /* Why */
+.why h2,.reels h2,.first h2,.why dt,.first h3{color:var(--gold)}
 .why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px clamp(32px,5vw,64px);padding-block:clamp(64px,9vw,120px)}
 .why-lead p{margin-top:24px;font-size:1.25rem;line-height:1.5;max-width:32em}
 .why-photo{grid-column:2;grid-row:1/3;width:100%;align-self:center}
@@ -85,7 +87,7 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .reel:hover svg{width:88px;height:88px}
 
 /* Runs */
-.runs{background:var(--gold);padding-block:clamp(56px,8vw,104px)}
+.runs{background:var(--gold);color:var(--black);padding-block:clamp(56px,8vw,104px)}
 .runs-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
 .runs-head a{font-weight:700;display:inline-block}
 .placed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--black);color:var(--white)}
@@ -96,10 +98,11 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .placed a{margin-top:auto;padding-top:20px;font-weight:600}
 .later-title{margin:48px 0 16px}
 .later{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
-.later li{padding:16px 20px;background:var(--white)}
+.later li{padding:16px 20px;background:var(--black);color:var(--white)}
+.later time{color:var(--gold)}
 .later time{font:800 2.25rem/1 var(--stencil);text-transform:uppercase;white-space:nowrap}
 .later .vets{grid-column:span 4;order:1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding-block:22px;background:var(--red);color:var(--white)}
-.vets time{font-size:3rem}
+.vets time{font-size:3rem;color:var(--white)}
 .vets span{font-weight:600}
 .past{opacity:.55}
 .past time{text-decoration:line-through;text-decoration-thickness:3px}
@@ -115,14 +118,14 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .check{background:var(--olive);color:var(--white);padding-block:clamp(56px,8vw,104px)}
 .check-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px);align-items:center}
 .check p{margin-top:20px;font-size:1.125rem;max-width:36em}
-.check aside{background:var(--white);color:var(--black);padding:clamp(24px,3vw,36px)}
-.check aside h3{font-size:1.375rem}
+.check aside{background:var(--black);color:var(--white);padding:clamp(24px,3vw,36px)}
+.check aside h3{font-size:1.375rem;color:var(--gold)}
 .check aside p{margin-top:8px;font-size:1rem}
 .check li a{display:block;padding-block:12px;font-weight:700;font-size:1.1875rem}
 .check ul{margin-top:12px}
 
 /* Join and footer */
-.join{background:var(--gold);padding-block:clamp(56px,8vw,104px)}
+.join{background:var(--gold);color:var(--black);padding-block:clamp(56px,8vw,104px)}
 .join h2{font-size:clamp(3rem,8vw,6.5rem)}
 .join p{margin:20px 0 28px;font-size:1.1875rem;max-width:36em}
 .join .also{margin:32px 0 0;font-size:1.0625rem}
